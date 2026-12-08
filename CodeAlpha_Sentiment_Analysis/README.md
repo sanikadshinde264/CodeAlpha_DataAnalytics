@@ -131,7 +131,7 @@ Open the `sentiment_outputs/` folder.
 **Sanika Deepak Shinde**
 🎓 Data Analytics Intern · CodeAlpha
 
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) · 💻 [GitHub](https://github.com/sanikadshinde264)
+🔗 [LinkedIn](https://www.linkedin.com/in/sanikadshinde264) · 💻 [GitHub](https://github.com/sanikadshinde264)
 
 ---
 
