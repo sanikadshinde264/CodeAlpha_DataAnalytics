@@ -108,7 +108,7 @@ The scraper creates `products.csv` in the same folder.
 **Sanika Deepak Shinde**
 🎓 Data Analytics Intern · CodeAlpha
 
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) · 💻 [GitHub](https://github.com/your-username)
+🔗 [LinkedIn](https://www.linkedin.com/in/sanikadshinde264) · 💻 [GitHub](https://github.com/sanikadshinde264)
 
 ---
 
