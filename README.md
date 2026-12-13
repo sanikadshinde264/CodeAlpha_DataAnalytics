@@ -12,7 +12,7 @@ This repository contains my **CodeAlpha Data Analytics Internship** projects in 
 | 🛒 **E-Commerce EDA** | Exploring sales and customer data for trends and patterns | [View Project](./CodeAlpha_E-Commerce_Exploratory_Data_Analysis) |
 | 💬 **Sentiment Analysis** | Analyzing sentiment in text using NLP | [View Project](./CodeAlpha_Sentiment_Analysis) |
 
-📜 **[View Offer Letter Certificate](./Certificates)**
+📜 **[View Offer Letter Certificate](./Certificates/Sanika_Deepak_Shinde_CodeAlpha_Data_Analytics_Internship_Offer_Letter.pdf)**
 
 ---
 
