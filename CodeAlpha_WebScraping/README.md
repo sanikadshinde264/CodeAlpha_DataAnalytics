@@ -1,34 +1,30 @@
-# 🕷️ Web Scraping: E-commerce Product Analysis
+# 🕷️ Project Title
 
-> CodeAlpha Data Analytics Internship · Task 1
+**Web Scraping: E-Commerce Product Analysis**
+CodeAlpha Data Analytics Internship · Task 1
+
+## 📌 Project Overview
 
 A Python web scraper that collects product data from a public e-commerce sandbox site and turns it into a clean, analysis-ready CSV dataset.
 
----
+## ❓ Problem Statement
 
-## 🎯 Objective
+Product information on websites is spread across many pages and is slow to collect by hand. This project automates the collection.
 
-Use Python to extract data from web pages, handle HTML structure and pagination, and build a custom dataset for e-commerce product analysis.
+## 🎯 Objectives
 
-## 🌐 Data Source
+- Extract data from web pages using Python.
+- Handle HTML structure and pagination.
+- Build a custom dataset for product analysis.
 
-**[books.toscrape.com](https://books.toscrape.com)** is a public sandbox website built specifically for practising web scraping, so it is safe and legal to scrape.
+## 📂 Dataset Description
 
-## 🛠️ Tech Stack
-
-| Tool | Purpose |
-|------|---------|
-| 🐍 Python 3 | Core language |
-| 🌍 Requests | Fetching web pages |
-| 🍜 BeautifulSoup4 | Parsing HTML |
-| 🐼 Pandas | Cleaning data and saving CSV |
-
-## 📦 Data Collected
+The scraper saves one row per book to `products.csv`.
 
 | Field | Description |
-|-------|-------------|
+|---|---|
 | 📖 `title` | Product name |
-| 💰 `price` | Price in £ (converted to a number) |
+| 💰 `price` | Price in £ |
 | ⭐ `rating` | Star rating, 1 to 5 |
 | ✅ `in_stock` | Availability (True/False) |
 | 🗂️ `category` | Product category |
@@ -37,79 +33,85 @@ Use Python to extract data from web pages, handle HTML structure and pagination,
 | 📦 `stock_count` | Units available |
 | 🔗 `url` | Product page link |
 
-## ✨ Features
+## 📥 Data Collection
 
-- 🔄 **Automatic pagination:** follows the "next" button through every page
-- 🔍 **Two-level scraping:** listing pages plus individual product pages
+The data comes from **[books.toscrape.com](https://books.toscrape.com)**, a public sandbox built for practising web scraping.
+
+- 🔄 **Pagination:** follows the “next” button through every page
+- 🔍 **Two-level scraping:** reads listing pages and individual product pages
 - 🔁 **Retry logic:** retries failed requests up to 3 times
-- ⏱️ **Polite scraping:** 1-second delay between requests
-- 🧹 **Data cleaning:** removes duplicates, fixes encoding, converts prices and ratings to numbers
-- 💾 **CSV export:** saves a ready-to-analyse `products.csv`
+- ⏱️ **Polite scraping:** waits 1 second between requests
 
-## 📁 Project Structure
+## 🧹 Data Cleaning and Preprocessing
 
-```
+- Removes duplicates.
+- Fixes text encoding.
+- Converts prices and ratings to numbers.
+
+## 📈 Results and Findings
+
+The scraper produces `products.csv`, a structured dataset ready for analysis.
+
+## ✅ Conclusion
+
+The project automates product data collection across multiple pages and prepares a clean dataset for further analysis.
+
+## 🚀 Future Improvements
+
+- Add visualizations and a full EDA notebook.
+- Store data in a SQLite database.
+- Speed up scraping with concurrent requests, while respecting site limits.
+- Extend the scraper to other sites that permit scraping.
+
+## 🛠️ Technologies and Libraries Used
+
+| Tool | Purpose |
+|---|---|
+| 🐍 Python 3 | Core language |
+| 🌍 Requests | Fetching web pages |
+| 🍜 BeautifulSoup4 | Parsing HTML |
+| 🐼 Pandas | Cleaning data and saving the CSV |
+
+## 🗂️ Project Folder Structure
+
+```text
 CodeAlpha_WebScraping/
-├── 🐍 scrape_products.py   # Main scraper script
-├── 📊 products.csv         # Generated dataset
-└── 📘 README.md            # Project documentation
+├── scrape_products.py   # Main scraper script
+├── products.csv         # Generated dataset
+└── README.md            # Project documentation
 ```
 
-## 🚀 How to Run
+## 💻 Installation and Setup
 
-**1️⃣ Clone the repository**
 ```bash
-git clone https://github.com/<your-username>/CodeAlpha_WebScraping.git
-cd CodeAlpha_WebScraping
-```
-
-**2️⃣ Install dependencies**
-```bash
+git clone https://github.com/sanikadshinde264/CodeAlpha_DataAnalytics.git
+cd CodeAlpha_DataAnalytics/CodeAlpha_WebScraping
 pip install requests beautifulsoup4 pandas
 ```
 
-**3️⃣ Run the scraper**
+## ▶️ How to Run the Project
+
 ```bash
 python scrape_products.py
 ```
 
-**4️⃣ Get your data** 🎉
 The scraper creates `products.csv` in the same folder.
 
-> 💡 **Tip:** to test quickly, set `MAX_PAGES = 2` in the script. For a faster full run, set `SCRAPE_DETAILS = False`.
-
-## 📈 Key Insights
-
-> ✏️ *Fill these in after running the scraper and exploring `products.csv`.*
-
-- 💷 Average product price: **£__**
-- ⭐ Average rating: **__ / 5**
-- 🏆 Most expensive category: **__**
-- 📚 Category with the most products: **__**
-- 🔗 Relationship between price and rating: **__**
-
-## 🧠 What I Learned
-
-- 🧱 Reading and navigating HTML structure with CSS selectors
-- 🔄 Handling pagination and multi-page navigation
-- 🛡️ Writing reliable scrapers with error handling and delays
-- 🧹 Turning messy web data into a clean, structured dataset
-- ⚖️ Scraping ethically: checking `robots.txt` and site terms
-
-## 🔮 Future Improvements
-
-- 📊 Add visualizations and a full EDA notebook
-- 🗄️ Store data in a database (SQLite)
-- ⚡ Speed up scraping with concurrent requests
-- 🧭 Extend to other e-commerce sites
+> 💡 **Tip:** For a quick test, set `MAX_PAGES = 2` in the script. For a faster full run, set `SCRAPE_DETAILS = False`.
 
 ## 👩‍💻 Author
 
 **Sanika Deepak Shinde**
-🎓 Data Analytics Intern · CodeAlpha
-
-🔗 [LinkedIn](https://www.linkedin.com/in/sanikadshinde264) · 💻 [GitHub](https://github.com/sanikadshinde264)
+Data Analytics Intern, CodeAlpha
 
 ---
 
-⭐ *If you found this project useful, give it a star!*
+## 🔗 Connect With Me
+
+* 📧 **Email:** [sanikadeepakshinde@gmail.com](mailto:sanikadeepakshinde@gmail.com)
+* 💼 **LinkedIn:** [linkedin.com/in/sanikadshinde264](https://linkedin.com/in/sanikadshinde264)
+* 🐙 **GitHub:** [github.com/sanikadshinde264](https://github.com/sanikadshinde264)
+
+---
+
+⭐ Thank you for visiting my repository!
