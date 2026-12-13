@@ -63,8 +63,6 @@ Text sentiment was compared with star ratings and matched **80%** of the time.
 - **Strongest emotions:** trust (23%), joy (22%), anticipation (19%)
 - **Trend:** stable, with the positive share moving only 0.6 points between the two halves of the period
 
-Read the [full write-up](KEY_FINDINGS.md) or the [auto-generated insights](sentiment_outputs/key_insights.md).
-
 **Recommendations**
 
 - Check packaging, shipping, order problems and price against value for poorly reviewed products.
