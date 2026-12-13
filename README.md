@@ -12,7 +12,7 @@ This repository contains my **CodeAlpha Data Analytics Internship** projects in 
 | 🛒 **E-Commerce EDA** | Exploring sales and customer data for trends and patterns | [View Project](./CodeAlpha_E-Commerce_Exploratory_Data_Analysis) |
 | 💬 **Sentiment Analysis** | Analyzing sentiment in text using NLP | [View Project](./CodeAlpha_Sentiment_Analysis) |
 
-📜 **[View Certificate](./Certificates)**
+📜 **[View Offer Letter Certificate](./Certificates)**
 
 ---
 
