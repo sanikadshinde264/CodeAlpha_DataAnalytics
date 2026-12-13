@@ -16,20 +16,6 @@ This repository contains my **CodeAlpha Data Analytics Internship** projects in 
 
 ---
 
-### 🔍 Analysis Performed
-
-- 📋 Reviewed data structure, data types and summary statistics
-- 🧹 Checked missing values, duplicates, the duplicate Age column and revenue consistency
-- 📦 Detected outliers using the IQR method and boxplots
-- 📅 Analyzed monthly, quarterly and yearly sales trends and seasonality
-- 🛍️ Compared revenue and units sold by product category and price band
-
-### 🛠️ Tools & Technologies
-
-Python • Pandas • NumPy • Matplotlib • Seaborn • SciPy
-
----
-
 ## 🔗 Connect With Me
 
 **Sanika Deepak Shinde**
